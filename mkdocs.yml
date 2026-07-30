@@ -1,0 +1,56 @@
+site_name: Payments Academy
+
+site_description: >
+  A structured learning platform covering Payments,
+  Faster Payments, Banking Operations, ISO 20022,
+  Cards, Treasury and Compliance.
+
+site_author: GSriidhar
+
+theme:
+  name: material
+
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+
+plugins:
+  - search
+
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+
+nav:
+
+  - Home: index.md
+
+  - Foundations:
+      - Overview: 01-foundations/index.md
+
+  - Faster Payments:
+      - Overview: 02-faster-payments/index.md
+
+  - Cards:
+      - Overview: 03-cards/index.md
+
+  - ISO 20022:
+      - Overview: 04-iso20022/index.md
+
+  - Treasury:
+      - Overview: 05-treasury/index.md
+
+  - Risk & Compliance:
+      - Overview: 06-risk-compliance/index.md
+
+  - Interview Preparation:
+      - Overview: 07-interview-prep/index.md
+
+  - Glossary:
+      - Payments Glossary: glossary/index.md
